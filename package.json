@@ -1,15 +1,17 @@
 {
   "name": "pabal-btc-bot",
-  "version": "0.1.0",
-  "description": "BTC/USD paper-trading agent server for Pabal (GIWA testnet)",
+  "version": "0.2.0",
+  "description": "BTC/USDT futures paper-trading agent server for Pabal (GIWA testnet)",
   "type": "module",
   "main": "server.js",
   "engines": { "node": ">=20" },
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "test": "node test-local.js"
   },
   "dependencies": {
+    "ethers": "^6.13.4",
     "express": "^4.21.2"
   },
   "license": "MIT"
